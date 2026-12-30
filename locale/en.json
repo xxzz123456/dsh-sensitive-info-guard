@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sensitive information guard",
+    "description": "Input-time reminders only; never rewrites or blocks sending. Requirements: Windows 10/11 and DSH Desktop 0.4.0-rc.1 (other versions/OS untested, may need adaptation). Image OCR requires Windows PowerShell 5.1 and the Chinese OCR language pack (Windows.Media.Ocr/Windows.Data.Pdf). Office/PDF text and embedded-image OCR also require the Python runtime bundled with DSH plus pypdf/python-docx/openpyxl/python-pptx; without them those files show as unchecked. Settings are stored in the plugin directory at data/settings.json, which must be writable. Checks names (labels/self-introductions, or standalone name cells in spreadsheets), ID numbers, phone numbers, bank cards, email, keys/passwords, hospital names, and detailed addresses (region-level not flagged). The settings page can toggle built-in categories, inspect rules, and add/edit custom keyword/regex rules. Everything runs locally without network access. Heuristic rules and OCR can miss or over-report items; this is not a complete DLP solution. Only local absolute Desktop @file references are read."
+  }
+}

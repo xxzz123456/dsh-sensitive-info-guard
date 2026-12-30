@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "敏感信息卫士",
+    "description": "仅在输入时提醒，不改写、不阻止发送。环境要求：Windows 10/11、DSH Desktop 0.4.0-rc.1（其他版本/系统未验证，可能需要适配）；图片 OCR 需 Windows PowerShell 5.1 与中文 OCR 语言包（Windows.Media.Ocr/Windows.Data.Pdf）；Office/PDF 文本与内嵌图片还需 DSH 自带 Python 及其 pypdf/python-docx/openpyxl/python-pptx，缺失时这些文件会显示无法检查；设置保存在插件目录 data/settings.json（目录需可写）。检查姓名（带标签/自报或表格纯姓名单元格）、身份证号、手机号/座机、银行卡号、邮箱、密钥/口令、医院名称、详细地址（区域级不提示）；规则页可开关内置类别、查看规则、增删自定义关键词/正则。全部本机运行，不联网；基于规则与 OCR，可能漏报/误报，不是完整 DLP；姓名仅启发式识别；只解析 Desktop 本地绝对路径的 @文件引用。"
+  }
+}

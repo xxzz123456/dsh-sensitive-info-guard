@@ -1,0 +1,7 @@
+- insert:
+    - id: sensitive-guard
+      name: 'dsh-sensitive-info-guard'
+      config:
+        maxAttachmentBytes: 31457280
+        scanTimeoutMs: 90000
+        extraTerms: []

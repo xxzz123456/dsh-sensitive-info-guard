@@ -1,0 +1,67 @@
+{
+  "name": "dsh-sensitive-info-guard",
+  "version": "1.0.0",
+  "description": "Input-time sensitive-information reminders for DeepSeek Harness (DSH) on Windows: text, images, files, and @file references, plus rule settings. Requires DSH Desktop 0.4.0-rc.1, Windows PowerShell 5.1 OCR, and DSH bundled Python for Office/PDF.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "check-sensitive.cmd",
+    "lib",
+    "tools",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-plugin-manager"
+      ]
+    }
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "os": [
+    "win32"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/xxzz123456/dsh-sensitive-info-guard#readme",
+  "bugs": {
+    "url": "https://github.com/xxzz123456/dsh-sensitive-info-guard/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xxzz123456/dsh-sensitive-info-guard.git"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "privacy",
+    "sensitive-information",
+    "pii",
+    "redaction",
+    "security"
+  ],
+  "scripts": {
+    "test": "node tests/rules.test.mjs"
+  }
+}
